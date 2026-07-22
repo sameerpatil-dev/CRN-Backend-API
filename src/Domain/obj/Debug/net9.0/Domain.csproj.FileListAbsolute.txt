@@ -1,0 +1,11 @@
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\Sameer Patil\CRN-Backend-API\src\Domain\obj\Debug\net9.0\ref\Domain.dll
